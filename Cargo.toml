@@ -1,0 +1,13 @@
+[package]
+name = "rust_example_sorting"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Implementacao de referencia de algoritmos de ordenacao com analise de complexidade."
+authors = ["Engineering Team <engineering@example.com>"]
+license = "MIT"
+repository = "https://git.example.com/rust-example-sorting"
+keywords = ["reference", "example"]
+readme = "README.md"
+
+[dependencies]
